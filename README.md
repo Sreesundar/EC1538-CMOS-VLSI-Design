@@ -1,4 +1,4 @@
-# CMOS VLSI Design
+# EC1538 CMOS VLSI Design
 
 A practical laboratory record for **EC1538 – CMOS VLSI Design**, covering transistor-level CMOS circuit design, sequential circuits, memory cells, and RTL-based digital design using Verilog HDL.
 
